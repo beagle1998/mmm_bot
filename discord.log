@@ -1,0 +1,550 @@
+[2025-12-04 18:52:33] [INFO    ] discord.client: logging in using static token
+[2025-12-04 18:52:34] [DEBUG   ] discord.http: GET https://discord.com/api/v10/users/@me with None has returned 200
+[2025-12-04 18:52:34] [DEBUG   ] discord.http: GET /users/@me has found its initial rate limit bucket hash (78bb8553d9352a5a2f89f9def401287a).
+[2025-12-04 18:52:34] [DEBUG   ] discord.http: GET https://discord.com/api/v10/users/@me has received {'id': '1435790854609571850', 'username': 'melon-bot-practice', 'avatar': 'e9ac42824452c15dac43bfdb7b88dcac', 'discriminator': '6082', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None, 'mfa_enabled': False, 'locale': 'en-US', 'premium_type': 0, 'email': None, 'verified': True, 'bio': ''}
+[2025-12-04 18:52:34] [DEBUG   ] discord.http: GET https://discord.com/api/v10/oauth2/applications/@me with None has returned 200
+[2025-12-04 18:52:34] [DEBUG   ] discord.http: GET /oauth2/applications/@me has found its initial rate limit bucket hash (d28a133af187e91d71d96a223467ce49).
+[2025-12-04 18:52:34] [DEBUG   ] discord.http: GET https://discord.com/api/v10/oauth2/applications/@me has received {'id': '1435790854609571850', 'name': 'melon-bot-practice', 'icon': 'e9ac42824452c15dac43bfdb7b88dcac', 'description': '', 'type': None, 'bot': {'id': '1435790854609571850', 'username': 'melon-bot-practice', 'avatar': 'e9ac42824452c15dac43bfdb7b88dcac', 'discriminator': '6082', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'summary': '', 'is_monetized': False, 'is_verified': False, 'is_discoverable': False, 'bot_public': True, 'bot_require_code_grant': False, 'install_params': {'scopes': ['applications.commands'], 'permissions': '0'}, 'integration_types_config': {'0': {'oauth2_install_params': {'scopes': ['applications.commands'], 'permissions': '0'}}, '1': {'oauth2_install_params': {'scopes': ['applications.commands'], 'permissions': '0'}}}, 'verify_key': '24023c9aa90d8802bf0c37a4144c80627baa5086ffb24886f657325d26e8cadc', 'flags': 565248, 'hook': True, 'storefront_available': False, 'redirect_uris': [], 'interactions_endpoint_url': None, 'role_connections_verification_url': None, 'owner': {'id': '180895908416847872', 'username': 'beagle09', 'avatar': 'b9f7384a2af2f765a01087afc5f117fb', 'discriminator': '0', 'public_flags': 0, 'flags': 0, 'banner': None, 'accent_color': 659263, 'global_name': 'Aether', 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': '#0a0f3f', 'clan': None, 'primary_guild': None}, 'approximate_guild_count': 1, 'approximate_user_install_count': 0, 'approximate_user_authorization_count': 0, 'interactions_event_types': [], 'interactions_version': 1, 'explicit_content_filter': 0, 'rpc_application_state': 0, 'store_application_state': 1, 'verification_state': 1, 'integration_public': True, 'integration_require_code_grant': False, 'discoverability_state': 1, 'discovery_eligibility_flags': 224, 'monetization_state': 1, 'verification_eligibility_flags': 91036, 'monetization_eligibility_flags': 181988, 'bot_approximate_guild_count': 1, 'team': None, 'internal_guild_restriction': 2, 'approved_consoles': [], 'pricing_localization_strategy': 'localized_price_sets'}
+[2025-12-04 18:52:34] [DEBUG   ] discord.gateway: Created websocket connected to wss://gateway.discord.gg/
+[2025-12-04 18:52:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 10, 'd': {'heartbeat_interval': 41250, '_trace': ['["gateway-prd-arm-us-east1-c-w94f",{"micros":0.0}]']}}
+[2025-12-04 18:52:34] [DEBUG   ] discord.gateway: Shard ID None has sent the IDENTIFY payload.
+[2025-12-04 18:52:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:52:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'READY', 's': 1, 'op': 0, 'd': {'v': 10, 'user_settings': {}, 'user': {'verified': True, 'username': 'melon-bot-practice', 'primary_guild': None, 'mfa_enabled': False, 'id': '1435790854609571850', 'global_name': None, 'flags': 0, 'email': None, 'discriminator': '6082', 'clan': None, 'bot': True, 'avatar': 'e9ac42824452c15dac43bfdb7b88dcac'}, 'session_type': 'normal', 'session_id': '57578fcbdd5c496e35d2a2a28686e753', 'resume_gateway_url': 'wss://gateway-us-east1-c.discord.gg', 'relationships': [], 'private_channels': [], 'presences': [], 'guilds': [{'unavailable': True, 'id': '614745923494608906'}], 'guild_join_requests': [], 'geo_ordered_rtc_regions': ['us-west', 'santa-clara', 'oregon', 'seattle', 'us-south'], 'game_relationships': [], 'auth': {}, 'application': {'id': '1435790854609571850', 'flags': 565248}, '_trace': ['["gateway-prd-arm-us-east1-c-w94f",{"micros":212140,"calls":["id_created",{"micros":600,"calls":[]},"session_lookup_time",{"micros":238,"calls":[]},"session_lookup_finished",{"micros":11,"calls":[]},"discord-sessions-prd-2-80",{"micros":210725,"calls":["start_session",{"micros":189713,"calls":["discord-api-rpc-6d566c5db7-qvhq6",{"micros":55483,"calls":["get_user",{"micros":5484},"get_guilds",{"micros":3489},"send_scheduled_deletion_message",{"micros":22},"guild_join_requests",{"micros":739},"authorized_ip_coro",{"micros":10},"pending_payments",{"micros":1587},"apex_experiments",{"micros":105804},"user_activities",{"micros":8},"played_application_ids",{"micros":5},"linked_users",{"micros":4}]}]},"starting_guild_connect",{"micros":32,"calls":[]},"presence_started",{"micros":265,"calls":[]},"guilds_started",{"micros":63,"calls":[]},"lobbies_started",{"micros":1,"calls":[]},"guilds_connect",{"micros":1,"calls":[]},"presence_connect",{"micros":20628,"calls":[]},"connect_finished",{"micros":20636,"calls":[]},"build_ready",{"micros":13,"calls":[]},"clean_ready",{"micros":1,"calls":[]},"optimize_ready",{"micros":0,"calls":[]},"split_ready",{"micros":0,"calls":[]}]}]}]']}}
+[2025-12-04 18:52:34] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-12-04 18:52:34] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 57578fcbdd5c496e35d2a2a28686e753).
+[2025-12-04 18:52:34] [DEBUG   ] discord.client: Dispatching event connect
+[2025-12-04 18:52:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'GUILD_CREATE', 's': 2, 'op': 0, 'd': {'guild_scheduled_events': [], 'max_stage_video_channel_users': 50, 'banner': None, 'stickers': [], 'profile': None, 'max_video_channel_users': 25, 'nsfw_level': 0, 'features': [], 'nsfw': False, 'application_command_counts': {}, 'id': '614745923494608906', 'premium_features': None, 'name': 'All_I', 'public_updates_channel_id': None, 'lazy': True, 'afk_channel_id': None, 'threads': [], 'activity_instances': [], 'owner_configured_content_level': 0, 'discovery_splash': None, 'mfa_level': 0, 'members': [{'user': {'username': 'melon-bot-practice', 'public_flags': 0, 'primary_guild': None, 'id': '1435790854609571850', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '6082', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': 'e9ac42824452c15dac43bfdb7b88dcac'}, 'roles': ['1435794697627897939', '614746743409475587', '1442709314652475494'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-06T00:55:31.876000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}], 'explicit_content_filter': 0, 'preferred_locale': 'en-US', 'home_header': None, 'voice_states': [], 'description': None, 'verification_level': 0, 'max_members': 25000000, 'inventory_settings': None, 'latest_onboarding_question_id': None, 'application_id': None, 'stage_instances': [], 'owner_id': '180895908416847872', 'member_count': 6, 'system_channel_id': '614745923494608908', 'default_message_notifications': 0, 'soundboard_sounds': [], 'icon': 'c02e593fcbbc86b196e1914cf837bed5', 'joined_at': '2025-11-06T00:55:31.876000+00:00', 'vanity_url_code': None, 'roles': [{'version': 0, 'unicode_emoji': None, 'tags': {}, 'position': 0, 'permissions': '2248473465839169', 'name': '@everyone', 'mentionable': False, 'managed': False, 'id': '614745923494608906', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126373, 'unicode_emoji': None, 'tags': {'bot_id': '432610292342587392'}, 'position': 12, 'permissions': '6979610688', 'name': 'Mudae', 'mentionable': False, 'managed': True, 'id': '614746155334500362', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126370, 'unicode_emoji': None, 'tags': {}, 'position': 11, 'permissions': '6546775625', 'name': 'admin', 'mentionable': False, 'managed': False, 'id': '614746329360498688', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 3447003}, 'color': 3447003}, {'version': 1764039126368, 'unicode_emoji': None, 'tags': {}, 'position': 10, 'permissions': '6546775617', 'name': 'new role', 'mentionable': False, 'managed': False, 'id': '614746605777715200', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126365, 'unicode_emoji': None, 'tags': {}, 'position': 9, 'permissions': '6546775617', 'name': 'bot', 'mentionable': False, 'managed': False, 'id': '614746743409475587', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 6323595}, 'color': 6323595}, {'version': 1764039126363, 'unicode_emoji': None, 'tags': {}, 'position': 8, 'permissions': '6546775617', 'name': 'new role', 'mentionable': False, 'managed': False, 'id': '614758615223500810', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126360, 'unicode_emoji': None, 'tags': {'bot_id': '827393342308352030'}, 'position': 7, 'permissions': '2148001856', 'name': 'Time_Zone_09', 'mentionable': False, 'managed': True, 'id': '827393855279071254', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126357, 'unicode_emoji': None, 'tags': {'bot_id': '827784755436716032'}, 'position': 6, 'permissions': '2148001856', 'name': 'e7_09', 'mentionable': False, 'managed': True, 'id': '827797189211455511', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126354, 'unicode_emoji': None, 'tags': {'bot_id': '841562149700894720'}, 'position': 5, 'permissions': '67584', 'name': 'Cute_Sticks_09', 'mentionable': False, 'managed': True, 'id': '841590821782552598', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126350, 'unicode_emoji': None, 'tags': {'bot_id': '1435790854609571850'}, 'position': 4, 'permissions': '563087392843840', 'name': 'melon-bot-practice', 'mentionable': False, 'managed': True, 'id': '1435794697627897939', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1764039126348, 'unicode_emoji': None, 'tags': {}, 'position': 3, 'permissions': '0', 'name': 'eng1', 'mentionable': False, 'managed': False, 'id': '1435807108414177330', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 15277667}, 'color': 15277667}, {'version': 1764039126345, 'unicode_emoji': None, 'tags': {}, 'position': 2, 'permissions': '0', 'name': 'usa1', 'mentionable': False, 'managed': False, 'id': '1435807199887753448', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 3066993}, 'color': 3066993}, {'version': 1764039126609, 'unicode_emoji': None, 'tags': {}, 'position': 1, 'permissions': '0', 'name': 'readme', 'mentionable': False, 'managed': False, 'id': '1442709314652475494', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 1752220}, 'color': 1752220}], 'embedded_activities': [], 'channels': [{'version': 1764649516681, 'type': 4, 'position': 4, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1049600', 'allow': '0'}], 'parent_id': None, 'name': 'P', 'id': '939696244622753862', 'flags': 0}, {'version': 1764649543288, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 11, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'ak', 'last_pin_timestamp': '2022-10-10T00:32:50+00:00', 'last_message_id': '1363276611499065424', 'id': '1021612256284397649', 'flags': 0}, {'version': 1764649516767, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 24, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '941114784416419933', 'nsfw': False, 'name': 'dnd', 'last_pin_timestamp': '2022-02-06T06:16:19+00:00', 'last_message_id': '1251844178665803806', 'id': '924654612286427167', 'flags': 0}, {'version': 1764649516791, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 27, 'permission_overwrites': [], 'parent_id': '941114784416419933', 'nsfw': False, 'name': 'pf2e', 'last_message_id': '1065412315798847558', 'id': '936378245304184914', 'flags': 0}, {'version': 1764649543303, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 12, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'reading', 'last_pin_timestamp': '2024-09-23T09:10:42+00:00', 'last_message_id': '1445717594291179595', 'id': '1153349889179254834', 'flags': 0}, {'version': 1764649516784, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 26, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '941114784416419933', 'nsfw': False, 'name': 'dnd-test', 'last_message_id': '1079528733855199313', 'id': '935789687820414986', 'flags': 0}, {'version': 1764649543280, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 10, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'art', 'last_message_id': '1442010376463056906', 'id': '1011495390392094820', 'flags': 0}, {'version': 1764649523681, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 19, 'permission_overwrites': [], 'parent_id': '1445269540006137876', 'nsfw': False, 'name': 'wow', 'last_message_id': '1414532011518988339', 'id': '1409082846739562577', 'flags': 0}, {'version': 1764649516693, 'type': 4, 'position': 5, 'permission_overwrites': [], 'parent_id': None, 'name': 'Voice Channels', 'id': '614745923494608909', 'flags': 0}, {'version': 0, 'type': 4, 'position': 0, 'permission_overwrites': [], 'name': 'Text Channels', 'id': '614745923494608907', 'flags': 0}, {'version': 1764649543421, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 14, 'permission_overwrites': [{'type': 0, 'id': '614746329360498688', 'deny': '0', 'allow': '0'}, {'type': 0, 'id': '614745923494608906', 'deny': '3072', 'allow': '0'}], 'parent_id': '1445269540006137876', 'nsfw': False, 'name': 'vtuber', 'last_message_id': '945656418978111499', 'id': '784020799304499211', 'flags': 0}, {'version': 1764649516732, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 20, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1049600', 'allow': '0'}], 'parent_id': '1250983538052960277', 'nsfw': False, 'name': 'job', 'last_message_id': '1414445725059780698', 'id': '1116110597529014312', 'flags': 0}, {'version': 1764649516775, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 25, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '941114784416419933', 'nsfw': False, 'name': 'foundry-modules', 'last_message_id': '1203510989442650186', 'id': '941114872366792744', 'flags': 0}, {'version': 1764649527429, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 17, 'permission_overwrites': [], 'parent_id': '1445269540006137876', 'nsfw': False, 'name': 'fitness', 'last_message_id': '1300228411515736146', 'id': '1266166462570168423', 'flags': 0}, {'version': 1764649516804, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 29, 'permission_overwrites': [], 'parent_id': '941114784416419933', 'nsfw': False, 'name': 'maps', 'last_message_id': '1351379869484843070', 'id': '1059692602355634296', 'flags': 0}, {'version': 1764649516851, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 33, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '939696244622753862', 'nsfw': False, 'name': '4-porn', 'last_message_id': '1092368060989591633', 'id': '939407157655404555', 'flags': 0}, {'version': 1764649516838, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 32, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '939696244622753862', 'nsfw': False, 'name': 'nsfw-sound', 'last_message_id': '1045657971453079562', 'id': '924563900891004958', 'flags': 0}, {'version': 1764649543152, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 4, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'scrap', 'last_message_id': '1194198703607652423', 'id': '944460707620073502', 'flags': 0}, {'version': 1764649534879, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 15, 'permission_overwrites': [], 'parent_id': '1445269540006137876', 'nsfw': False, 'name': 'elsword', 'last_message_id': '1366703025132929104', 'id': '1092652972703494206', 'flags': 0}, {'version': 1764649543345, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 13, 'permission_overwrites': [], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'hsr', 'last_message_id': '1239042734434816053', 'id': '1230040644119171072', 'flags': 0}, {'version': 1727563281289, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 0, 'permission_overwrites': [{'type': 0, 'id': '614746329360498688', 'deny': '0', 'allow': '0'}, {'type': 0, 'id': '614745923494608906', 'deny': '805829712', 'allow': '0'}], 'parent_id': '614745923494608907', 'name': 'general', 'last_pin_timestamp': '2024-09-28T22:41:21+00:00', 'last_message_id': '1446295823989080269', 'id': '614745923494608908', 'flags': 0}, {'version': 1764649516740, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 21, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1049600', 'allow': '0'}], 'parent_id': '1250983538052960277', 'nsfw': False, 'name': 'dockery', 'last_message_id': '1254969426214649857', 'id': '1250983709784670218', 'flags': 0}, {'version': 1764649543221, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 6, 'permission_overwrites': [], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'meme', 'last_message_id': '1343217908431716362', 'id': '975924754810826762', 'flags': 0}, {'version': 1764649531157, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 16, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '1445269540006137876', 'nsfw': False, 'name': 'poe', 'last_pin_timestamp': '2024-03-29T18:36:22+00:00', 'last_message_id': '1437777808893153321', 'id': '1176422337747374170', 'flags': 0}, {'version': 1764649516797, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 28, 'permission_overwrites': [], 'parent_id': '941114784416419933', 'nsfw': False, 'name': 'dnd-images', 'last_message_id': '1087323124581814374', 'id': '943719427768188938', 'flags': 0}, {'version': 1764649516812, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 30, 'permission_overwrites': [], 'parent_id': '941114784416419933', 'nsfw': False, 'name': 'monsters', 'last_message_id': '1204098912319967344', 'id': '1116630056547123282', 'flags': 0}, {'version': 1764649516674, 'type': 4, 'position': 3, 'permission_overwrites': [], 'parent_id': None, 'name': 'ttrpg', 'id': '941114784416419933', 'flags': 0}, {'version': 0, 'user_limit': 0, 'type': 2, 'rtc_region': None, 'rate_limit_per_user': 0, 'position': 0, 'permission_overwrites': [{'type': 0, 'id': '614746329360498688', 'deny': '0', 'allow': '0'}, {'type': 0, 'id': '614745923494608906', 'deny': '271582736', 'allow': '0'}], 'parent_id': '614745923494608909', 'name': 'General', 'last_message_id': None, 'id': '614745923494608910', 'flags': 0, 'bitrate': 64000}, {'version': 1764649516827, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 31, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '939696244622753862', 'nsfw': False, 'name': 'lewd', 'last_message_id': '1438220251639844976', 'id': '788260168873541665', 'flags': 0}, {'version': 0, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 2, 'permission_overwrites': [], 'parent_id': '614745923494608907', 'name': 'rolling', 'last_message_id': '1332896437666578493', 'id': '614747055746842634', 'flags': 0}, {'version': 1764649525784, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 18, 'permission_overwrites': [], 'parent_id': '1445269540006137876', 'nsfw': False, 'name': 'lc', 'last_message_id': '1345521070983217163', 'id': '1297942817141821540', 'flags': 0}, {'version': 1764649516648, 'type': 4, 'position': 1, 'permission_overwrites': [], 'parent_id': None, 'name': 'archive', 'id': '1445269540006137876', 'flags': 0}, {'version': 1764649543253, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 8, 'permission_overwrites': [], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'ffxiv-glamour', 'last_message_id': '1379051316386594975', 'id': '1355368478214983700', 'flags': 0}, {'version': 1764649543201, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 5, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'save', 'last_message_id': '1440907697972318288', 'id': '954626797490823209', 'flags': 0}, {'version': 1764649543242, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 7, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'ffxiv', 'last_message_id': '1358139290508595403', 'id': '997586114544160858', 'flags': 0}, {'version': 1764649543269, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 9, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'ffxiv-recruit', 'last_message_id': '1108560032905297980', 'id': '1106011941631176764', 'flags': 0}, {'version': 1764649516756, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 23, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1049600', 'allow': '0'}], 'parent_id': '1250983538052960277', 'nsfw': False, 'name': 'proofs', 'last_message_id': '1444211817437204530', 'id': '1402842064919724042', 'flags': 0}, {'version': 1764649516858, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 34, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '939696244622753862', 'nsfw': False, 'name': 'food', 'last_message_id': '1375330896986767390', 'id': '968766997875802143', 'flags': 0}, {'version': 1764649516747, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 22, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}], 'parent_id': '1250983538052960277', 'nsfw': False, 'name': 'projects', 'last_message_id': '1340295186416275456', 'id': '1340295157966442506', 'flags': 0}, {'version': 1764649516656, 'type': 4, 'position': 2, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1049600', 'allow': '0'}], 'parent_id': None, 'name': 'career', 'id': '1250983538052960277', 'flags': 0}, {'version': 1764649516867, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 35, 'permission_overwrites': [{'type': 0, 'id': '614745923494608906', 'deny': '1049600', 'allow': '0'}], 'parent_id': '939696244622753862', 'nsfw': False, 'name': 'cursed', 'last_message_id': '1079587082831396944', 'id': '1079587061440458802', 'flags': 0}, {'version': 1762409671258, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 1, 'permission_overwrites': [{'type': 1, 'id': '827393342308352030', 'deny': '0', 'allow': '1024'}, {'type': 1, 'id': '827784755436716032', 'deny': '0', 'allow': '1024'}, {'type': 0, 'id': '614745923494608906', 'deny': '1024', 'allow': '0'}, {'type': 0, 'id': '614746743409475587', 'deny': '0', 'allow': '137439349824'}], 'parent_id': '614745923494608907', 'nsfw': False, 'name': 'bot-channel', 'last_message_id': '1442739909030051992', 'id': '826650354803408948', 'flags': 0}, {'version': 0, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 3, 'permission_overwrites': [], 'parent_id': '614745923494608907', 'name': 'management', 'last_message_id': '881134482483183626', 'id': '614747227797061632', 'flags': 0}], 'presences': [], 'afk_timeout': 300, 'region': 'deprecated', 'large': False, 'incidents_data': None, 'splash': None, 'safety_alerts_channel_id': None, 'unavailable': False, 'rules_channel_id': None, 'version': 1743215422276, 'premium_tier': 0, 'hub_type': None, 'emojis': [], 'premium_subscription_count': 0, 'system_channel_flags': 0, 'premium_progress_bar_enabled': False, 'moderator_reporting': None}}
+[2025-12-04 18:52:34] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-12-04 18:52:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'GUILD_MEMBERS_CHUNK', 's': 3, 'op': 0, 'd': {'nonce': '9bd8c1b0c23239b89dce464d80017d1a', 'members': [{'user': {'username': 'beagle09', 'public_flags': 0, 'primary_guild': None, 'id': '180895908416847872', 'global_name': 'Aether', 'display_name_styles': None, 'display_name': 'Aether', 'discriminator': '0', 'collectibles': None, 'bot': False, 'avatar_decoration_data': None, 'avatar': 'b9f7384a2af2f765a01087afc5f117fb'}, 'roles': ['614746329360498688', '1435807199887753448', '1435807108414177330', '1442709314652475494'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2019-08-24T09:00:49.590000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Mudae', 'public_flags': 65536, 'primary_guild': None, 'id': '432610292342587392', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '0807', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '29cb28fbf65a3958105026ab03abd306'}, 'roles': ['614746155334500362', '614746743409475587'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2019-08-24T09:01:44.855000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Time_Zone_09', 'public_flags': 0, 'primary_guild': None, 'id': '827393342308352030', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '2681', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': None}, 'roles': ['1435807199887753448', '614746743409475587', '827393855279071254'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2021-04-02T04:07:47.419000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'e7_09', 'public_flags': 0, 'primary_guild': None, 'id': '827784755436716032', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '8347', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '88f7a544680a6a687b0c9d750bf5a981'}, 'roles': ['1435807199887753448', '1435807108414177330', '614746743409475587', '827797189211455511'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2021-04-03T06:50:29.706000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Cute_Sticks_09', 'public_flags': 0, 'primary_guild': None, 'id': '841562149700894720', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '4688', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '83e300da976962e55ca1e986ed69f38d'}, 'roles': ['1435807199887753448', '614746743409475587', '841590821782552598'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2021-05-11T08:21:27.988000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'melon-bot-practice', 'public_flags': 0, 'primary_guild': None, 'id': '1435790854609571850', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '6082', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': 'e9ac42824452c15dac43bfdb7b88dcac'}, 'roles': ['1435794697627897939', '614746743409475587', '1442709314652475494'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-06T00:55:31.876000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}], 'guild_id': '614745923494608906', 'chunk_index': 0, 'chunk_count': 1}}
+[2025-12-04 18:52:34] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-12-04 18:52:34] [DEBUG   ] discord.state: Processed a chunk for 6 members in guild ID 614745923494608906.
+[2025-12-04 18:52:36] [DEBUG   ] discord.client: Dispatching event guild_available
+[2025-12-04 18:52:36] [DEBUG   ] discord.client: Dispatching event ready
+[2025-12-04 18:53:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_CREATE', 's': 4, 'op': 0, 'd': {'type': 0, 'tts': False, 'timestamp': '2025-12-05T02:53:08.197000+00:00', 'pinned': False, 'nonce': '7326589205889838537', 'mentions': [], 'mention_roles': ['1435807199887753448'], 'mention_everyone': False, 'member': {'roles': ['1435794697627897939', '614746743409475587', '1442709314652475494'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-06T00:55:31.876000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1446333542866092075', 'flags': 0, 'embeds': [], 'edited_timestamp': None, 'content': "<@&1435807199887753448> - It's the end of lab, so please post your standups before leaving!\n1. What did you this past week,\n2. What you are currently doing,\n3. What you will do next sprint (next week),\n4. Any blockers?", 'components': [], 'channel_type': 0, 'channel_id': '826650354803408948', 'author': {'username': 'melon-bot-practice', 'public_flags': 0, 'primary_guild': None, 'id': '1435790854609571850', 'global_name': None, 'display_name_styles': None, 'discriminator': '6082', 'collectibles': None, 'clan': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': 'e9ac42824452c15dac43bfdb7b88dcac'}, 'attachments': [], 'guild_id': '614745923494608906'}}
+[2025-12-04 18:53:06] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-12-04 18:53:06] [DEBUG   ] discord.client: Dispatching event message
+[2025-12-04 18:53:06] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/826650354803408948/messages with {"content":"<@&1435807199887753448> - It's the end of lab, so please post your standups before leaving!\n1. What did you this past week,\n2. What you are currently doing,\n3. What you will do next sprint (next week),\n4. Any blockers?","components":[],"nonce":"7326589205889838537","enforce_nonce":true,"tts":false} has returned 200
+[2025-12-04 18:53:06] [DEBUG   ] discord.http: POST /channels/{channel_id}/messages has found its initial rate limit bucket hash (3df15bae86f6647dd4dfcbd5c6949480).
+[2025-12-04 18:53:06] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/826650354803408948/messages has received {'type': 0, 'content': "<@&1435807199887753448> - It's the end of lab, so please post your standups before leaving!\n1. What did you this past week,\n2. What you are currently doing,\n3. What you will do next sprint (next week),\n4. Any blockers?", 'mentions': [], 'mention_roles': ['1435807199887753448'], 'attachments': [], 'embeds': [], 'timestamp': '2025-12-05T02:53:08.197000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1446333542866092075', 'channel_id': '826650354803408948', 'author': {'id': '1435790854609571850', 'username': 'melon-bot-practice', 'avatar': 'e9ac42824452c15dac43bfdb7b88dcac', 'discriminator': '6082', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'pinned': False, 'mention_everyone': False, 'tts': False, 'nonce': '7326589205889838537'}
+[2025-12-04 18:53:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:53:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:53:57] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:53:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:54:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:54:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:55:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:55:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:56:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:56:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:56:42] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:56:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:57:23] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:57:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:58:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:58:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:58:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:58:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 18:59:27] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 18:59:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:00:08] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:00:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:00:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:00:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:01:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:01:31] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:02:12] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:02:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:02:53] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:02:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:03:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:03:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:04:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:04:16] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:04:57] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:04:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:05:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:05:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:06:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:06:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:07:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:07:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:07:42] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:07:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:08:23] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:08:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:09:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:09:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:09:46] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:09:46] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:10:27] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:10:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:11:08] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:11:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:11:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:11:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:12:31] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:12:31] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:13:12] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:13:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:13:53] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:13:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:14:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:14:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:15:16] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:15:16] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:15:57] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:15:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:16:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:16:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:17:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:17:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:18:01] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 4.
+[2025-12-04 19:18:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:18:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 7, 'd': None}
+[2025-12-04 19:18:39] [DEBUG   ] discord.gateway: Received RECONNECT opcode.
+[2025-12-04 19:18:39] [DEBUG   ] discord.client: Got a request to RESUME the websocket.
+[2025-12-04 19:18:39] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-12-04 19:18:39] [DEBUG   ] discord.gateway: Created websocket connected to wss://gateway-us-east1-c.discord.gg
+[2025-12-04 19:18:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 10, 'd': {'heartbeat_interval': 41250, '_trace': ['["gateway-prd-arm-us-east1-c-llzp",{"micros":0.0}]']}}
+[2025-12-04 19:18:39] [DEBUG   ] discord.gateway: Shard ID None has sent the RESUME payload.
+[2025-12-04 19:18:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:18:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'RESUMED', 's': 5, 'op': 0, 'd': {'_trace': ['["gateway-prd-arm-us-east1-c-llzp",{"micros":370,"calls":["id_created",{"micros":0,"calls":[]},"session_lookup_time",{"micros":141,"calls":[]},"session_lookup_finished",{"micros":8,"calls":[]},"discord-sessions-prd-2-80",{"micros":15}]}]']}}
+[2025-12-04 19:18:39] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-12-04 19:18:39] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 57578fcbdd5c496e35d2a2a28686e753.
+[2025-12-04 19:18:39] [DEBUG   ] discord.client: Dispatching event resumed
+[2025-12-04 19:19:20] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:19:20] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:20:01] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:20:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:20:43] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:20:43] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:21:24] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:21:24] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:22:05] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:22:05] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:22:46] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:22:46] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:23:28] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:23:28] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:24:09] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:24:09] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:24:50] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:24:50] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:25:31] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:25:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:26:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:26:13] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:26:54] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:26:54] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:27:35] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:27:35] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:28:16] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:28:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:28:58] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:28:58] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:29:39] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:29:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:30:20] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:30:20] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:31:01] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:31:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:31:43] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:31:43] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:32:24] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:32:24] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:33:05] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:33:05] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:33:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:33:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:34:28] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:34:28] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:35:09] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:35:09] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:35:50] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:35:50] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:36:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:36:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:37:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:37:13] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:37:54] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:37:54] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:38:35] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:38:35] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:39:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:39:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:39:58] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:39:58] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:40:39] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:40:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:41:20] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:41:20] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:42:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:42:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:42:43] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:42:43] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:43:24] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:43:24] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:44:05] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:44:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:44:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:44:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:45:28] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:45:28] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:46:09] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:46:09] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:46:50] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:46:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:47:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:47:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:48:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:48:13] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:48:54] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:48:54] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:49:35] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:49:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:50:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:50:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:50:58] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:50:58] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:51:39] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:51:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:52:20] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:52:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:53:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:53:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:53:43] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:53:43] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:54:24] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:54:24] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:55:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:55:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:55:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:55:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:56:28] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:56:28] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:57:09] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:57:09] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:57:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:57:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:58:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:58:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:59:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:59:13] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 19:59:54] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 19:59:54] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:00:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:00:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:01:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:01:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:01:58] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:01:58] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:02:39] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:02:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:03:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:03:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:04:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:04:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:04:43] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:04:43] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:05:24] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:05:24] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:06:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:06:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:06:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:06:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:07:28] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:07:28] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:08:09] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:08:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:08:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:08:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:09:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:09:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:10:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:10:13] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:10:54] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:10:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:11:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:11:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:12:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:12:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:12:58] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:12:58] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:13:39] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:13:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:14:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:14:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:15:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:15:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:15:43] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:15:43] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:16:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:16:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:17:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:17:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:17:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:17:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:18:28] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:18:28] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:19:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:19:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:19:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:19:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:20:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:20:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:21:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:21:13] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:21:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:21:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:22:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:22:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:23:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:23:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:23:58] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:23:58] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:24:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:24:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:25:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:25:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:26:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:26:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:26:43] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:26:43] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:27:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:27:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:28:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:28:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:28:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:28:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:29:28] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:29:28] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:30:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:30:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:30:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:30:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:31:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:31:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:32:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:32:14] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:32:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:32:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:33:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:33:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:34:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:34:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:34:58] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:34:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:35:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:35:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:36:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:36:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:37:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:37:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:37:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:37:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:38:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:38:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:39:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:39:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:39:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:39:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:40:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:40:29] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:41:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:41:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:41:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:41:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:42:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:42:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:43:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:43:14] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:43:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:43:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:44:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:44:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:45:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:45:17] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:45:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:45:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:46:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:46:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:47:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:47:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:48:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:48:02] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:48:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:48:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:49:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:49:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:50:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:50:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:50:47] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:50:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:51:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:51:29] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:52:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:52:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:52:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:52:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:53:32] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:53:33] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:54:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:54:14] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:54:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:54:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:55:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:55:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:56:17] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:56:18] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:56:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:56:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:57:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:57:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:58:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:58:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:59:02] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:59:03] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 20:59:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 20:59:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:00:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:00:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:01:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:01:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:01:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:01:48] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:02:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:02:29] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:03:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:03:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:03:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:03:51] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:04:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:04:33] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:05:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:05:14] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:05:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:05:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:06:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:06:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:07:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:07:18] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:07:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:07:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:08:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:08:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:09:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:09:21] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:10:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:10:03] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:10:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:10:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:11:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:11:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:12:06] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:12:06] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:12:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:12:48] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:13:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:13:29] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:14:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:14:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:14:51] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:14:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:15:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:15:33] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:16:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:16:14] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:16:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:16:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:17:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:17:37] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:18:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:18:18] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:18:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:18:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:19:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:19:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:20:21] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:20:22] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:21:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:21:03] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:21:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:21:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:22:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:22:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:23:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:23:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:23:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:23:48] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:24:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:24:29] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:25:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:25:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:25:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:25:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:26:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:26:33] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:27:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:27:14] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:27:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:27:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:28:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:28:37] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:29:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:29:18] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:29:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:29:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:30:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:30:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:31:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:31:22] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:32:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:32:03] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:32:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:32:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:33:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:33:25] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:34:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:34:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:34:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:34:48] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:35:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:35:29] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:36:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:36:10] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:36:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:36:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:37:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:37:33] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:38:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:38:14] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:38:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:38:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:39:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:39:37] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:40:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:40:18] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:40:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:40:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:41:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:41:41] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:42:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 5.
+[2025-12-04 21:42:22] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:42:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 7, 'd': None}
+[2025-12-04 21:42:32] [DEBUG   ] discord.gateway: Received RECONNECT opcode.
+[2025-12-04 21:42:32] [DEBUG   ] discord.client: Got a request to RESUME the websocket.
+[2025-12-04 21:42:32] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-12-04 21:42:32] [DEBUG   ] discord.gateway: Created websocket connected to wss://gateway-us-east1-c.discord.gg
+[2025-12-04 21:42:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 10, 'd': {'heartbeat_interval': 41250, '_trace': ['["gateway-prd-arm-us-east1-c-ck42",{"micros":0.0}]']}}
+[2025-12-04 21:42:32] [DEBUG   ] discord.gateway: Shard ID None has sent the RESUME payload.
+[2025-12-04 21:42:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:42:32] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'RESUMED', 's': 6, 'op': 0, 'd': {'_trace': ['["gateway-prd-arm-us-east1-c-ck42",{"micros":821,"calls":["id_created",{"micros":0,"calls":[]},"session_lookup_time",{"micros":632,"calls":[]},"session_lookup_finished",{"micros":23,"calls":[]},"discord-sessions-prd-2-80",{"micros":12}]}]']}}
+[2025-12-04 21:42:32] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-12-04 21:42:32] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 57578fcbdd5c496e35d2a2a28686e753.
+[2025-12-04 21:42:32] [DEBUG   ] discord.client: Dispatching event resumed
+[2025-12-04 21:43:13] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-12-04 21:43:13] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:43:54] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-12-04 21:43:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-12-04 21:44:36] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-12-04 21:44:36] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
